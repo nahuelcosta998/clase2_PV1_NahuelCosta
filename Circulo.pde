@@ -16,7 +16,7 @@ class Circulo {
   }
   
  public void display() { //dibuja el objeto 
-   fill (this.colour); 
+   fill (255,0,0); 
    circle (this.posicion.x, this.posicion.y , this.diametro) ; 
   
 }
